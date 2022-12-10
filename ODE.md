@@ -100,7 +100,7 @@ void ode(double myfunc(const double t, const double y), double y[], double t0, d
 void sys2RK2(void func(const double t, const double Y[], double dYdt[]), double y1[], double y2[], double t0, double tf, double h, double y1_init, double y2_init);
 ```
 
-이 함수는 2계 미분 방정식을 푸는 함수이다. 
+이 함수는 2계 미분 방정식을 푸는 함수이다. 1초일때의 값에 관심이 있다면 tf= 1을 넣으면 된다. 
 
 ##### 파라미터
 
